@@ -1,22 +1,59 @@
 |SL NO|QUESTIONS|ANSWERS|
-| 1  |Hello, Good afternoon.I think you people are visiting our company for the first time| 
-|2  |How can I help you guys ? What are you guys looking for ?|
-|  3  |Ok ,Is that for domestic use?|
-|4 |Ok, for which animal do you guys need this machine for ?|
-|5 |Of what size the machine should be?|
-| 6|Would you like to have different blocks for both the animals?|
-|7|Should it be on one side or opposite sides?|
-|8|Should it be portable ?|
-|9|Should the machine be automatic or semi-automatic ?|
-|10|Should the machine only feed solid food or should it include liquid sector ?|
-|11|What should be the capacity of the machine ?|
-|12|Which colour would you like to prefer?|
-|13|On what bases should the machine run ? either battery nor power?|
-|14|Would you like to add some sound or music for the machine?|
-|15|For how long should the battery run?|
-|16|Ok, within how many days do you guys want it ?|
-|17|Should the machine run containing backup power?|
-|18|Shall we add scheduled meal option?|
-|19|Should it be easily washable ?|
-|20|So what's your final budget ?|
-|21|Yes, we will try our best to fulfill your needs.|
+| 1  |Hello, Good afternoon.I think you people are visiting our company for the first time| Hello, Good afternoon. Yeah, It's our first time.|
+|2  |How can I help you guys ? What are you guys looking for ?|We want to have a pet feeding machine.|
+|  3  |Ok ,Is that for domestic use?|Yes, It's for domestic use.|
+|4 |Ok, for which animal do you guys need this machine for ?|we want the machine to feed our dog as well as our cat.|
+|5 |Of what size the machine should be?|It should be of 3ft*3ft*3ft.|
+| 6|Would you like to have different blocks for both the animals?|Yes, we want to different blocks.|
+|7|Should it be on one side or opposite sides?|we want it to be on opposite side|
+|8|Should it be portable ?|Yes, it should be portable.|
+|9|Should the machine be automatic or semi-automatic ?|It should be semi-automatic .|
+|10|Should the machine only feed solid food or should it include liquid sector ?|We want to have both solid as well as liquid.|
+|11|What should be the capacity of the machine ?|1/2kg for solid food and 1L of liquid.|
+|12|Which colour would you like to prefer?|We would prefer black colour.|
+|13|On what bases should the machine run ? either battery nor power?|It should run on battery.|
+|14|Would you like to add some sound or music for the machine?|Yes,definitely.
+|15|For how long should the battery run?|It should atleast run for 10 hours.
+|16|Ok, within how many days do you guys want it ?|Within 4 months.
+|17|Should the machine run containing backup power?|Yes sir,it should contain|
+|18|Shall we add scheduled meal option?|Yes sir, It will be very helpful|
+|19|Should it be easily washable ?|Sure sir.|
+|20|So what's your final budget ?|Our budget is upto 6000 to 8000|
+|21|Yes, we will try our best to fulfill your product| Thank you sir.|
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Yes, it should be portable.
+It should be semi-automatic .
+We want to have both solid as well as liquid.
+1/2kg for solid food and 1L of liquid.
+We would prefer black colour.
+It should run on battery.
+Yes,definitely.
+It should atleast run for 10 hours.
+Within 4 months.
+Yes sir,it should contain
+Yes sir, It will be very helpful
+Sure sir.
+Our budget is upto 6000 to 8000
+Thank you sir.
+
+
+
+
+
+
+
+
