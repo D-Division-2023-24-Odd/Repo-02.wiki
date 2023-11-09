@@ -1,20 +1,21 @@
-|SL NO|QUESTIONS|ANSWERS|OBJECTIVES|
-| 1  |How can I help you which animal.|want to have a pet feedig machine.|
-|2  |To feed which animal ?|We want to have a pet feeding machine.|
-|  3  |size of the machine?|should be a size of 3ft*3ft*3ft.|
-|4 |want different blocks for both animals.|yes|
-|5 |one side/opp sides|opp side|
-| 6|should it be portable.|yes|
-|7|automobile/semi automatic? |semi automatic|
-|8|solid food/include liquid sector|both sectors| 
-|9|capacity of the food|0.5 for solid food and 0.5 for liquid| 
-|10|colour prefence?|black/any other| 
-|11|what bases should the machine run|battery|
-|12|would you like to have sound/music.|yes|
-|13|battery duration ?.|atleast 10 hours|
-|14|requirement of machine|within 4 months| 
-|15|Scheduled meal option?|it will be helpful if added|
-|16|whats your final budget | 6000 to 8000|
+|SL NO|QUESTIONS|ANSWERS|CONSTRAINT|FUNCTION|OBJECTIVE|
+| 1  |How can I help you which animal.|want to have a pet feedig machine.||function|
+|2  |To feed which animal ?|We want to have a pet feeding machine.|constraint||
+|  3  |size of the machine?|should be a size of 3ft*3ft*3ft.|constraint||
+|4 |want different blocks for both animals.|yes|constraint||
+|5 |one side/opp sides|opp side||
+| 6|should it be portable.|yes||
+|7|automobile/semi automatic? |semi automatic||
+|8|solid food/include liquid sector|both sectors|| 
+|9|capacity of the food|0.5 for solid food and 0.5 for liquid|constraint|| 
+|10|colour prefence?|black/any other|||
+|11|what bases should the machine run|battery||function|
+|12|would you like to have sound/music.|yes||
+|13|battery duration ?.|atleast 10 hours|constraint||
+|14|requirement of machine|within 4 months| constraint||
+|15|Scheduled meal option?|it will be helpful if added||
+|16|want backup battery|yes||function||
+|17|whats your final budget | 6000 to 8000|constraint||
 
 
 
