@@ -6,7 +6,12 @@
 |03|It should be washable|It should be portable|
 
 
-|FUNCTIONAL TREE|
-![Screenshot 2023-12-21 164320](https://github.com/D-Division-2023-24-Odd/Repo-02/assets/146418964/1e0b19d6-f00e-49c9-9c45-dafd52f12f1e)
+4.5 SELECTION OF MEANS OF EACH CONCEPTS
 
-
+|SUB FUNCTIONS  |CONCEPT 1  |CONCEPT 2  |CONCEPT  3|CONCEPT 4   |
+|----------------|-----------|------------|--------|------------|
+|Food container  |100|200|500|1000|
+|SENSOR       |Thermister  |Ultrasonic sensor|IR sensor|Accelerometer|
+| Water       |1L   |2L  |1.5 L  |0.5L  |
+|Battery souce|Battery of 8v|NI-CD battery|Lithium battery |Battery of 9v|
+|Arduino   |Arduino mega ,2560Rev|Arduino leonardo,with headers|Arduino nano  |Arduino Uno Rev3|
