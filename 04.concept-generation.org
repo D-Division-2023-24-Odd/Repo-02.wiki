@@ -3,4 +3,9 @@
 ||FUNCTIONS FROM USER PERSPECTIVE|FUNCTIONS FROM DESIGNER PRESPECTIVE|
 |01|It should feed the pet| It should be semiautomatic|
 |02|It should even feed water| It should be user friendly|
-|03|It should be washable|It should be portable
+|03|It should be washable|It should be portable|
+
+
+|FUNCTIONAL TREE|
+
+[["C:\Users\Lenovo\Pictures\Screenshots\Screenshot 2023-12-21 164320.png"]]
