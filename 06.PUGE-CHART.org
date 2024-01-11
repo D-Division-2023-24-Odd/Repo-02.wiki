@@ -1,20 +1,20 @@
 Task 1.Assign Weights to the objectives.
 |Objectives |Weights|
-|Safety||
-|Ease of use||
-|Probability||
-|Use of standard parts||
-|Cost||
+|Safety|9|
+|Ease of use|8|
+|Battery|6|
+|Use of standard parts|3|
+|Cost|5|
 Task 2.Write Pugh chart for the 4 alternative designs shown in figures.
 |Design Objectives| Weights | Design 1|Design 2|Design 3|Design 4|
-|Safety|  |  |   |   |   |
-|Ease of use|  |   |   |  | |
-|Portability|  |   |   |  | |
-|Use of standard parts|   |   |   |  |  |
-|Cost|  |   |   |  |  |
-|Score(+)|  |   |   |   |  |
-|Score(-)| | | | | |
-|Total| | | | | |      
+|Safety| 9 | datum |  ++ |   +| +  |
+|Ease of use| 8 | datum  | +  | + | +|
+|Battery| 6 |datum   |  + |  ++|- |
+|Use of standard parts| 3  |datum   | +  | ++ | - |
+|Cost| 5 |  datum | -  | -- | + |
+|Score(+)|  |  datum | 5  | 6  |3  |
+|Score(-)| | datum|1 |2 | 2|
+|Total| |datum |30 | 25| 13|      
 Designs.
 Design 1
 
@@ -71,29 +71,29 @@ Design 4
 
 
 Task 3.Justification for the scores given
-|Design no.| Objective |Score Allocated| Justification fot the score |
-|1|Safety| | |
-||Ease of use| | |
-||Portability| | |
-||Use of standard| | |
-||Cost| |  |
-|2|Safety| | |
-||Ease of use| | |
-||Portability| | |
-||Use of standard| | |
-||Cost| |  |
-|3|Safety| | |
-||Ease of use| | |
-||Portability| | |
-||Use of standard| | |
-||Cost| |  |
-|4|Safety| | |
-||Ease of use| | |
-||Portability| | |
-||Use of standard| | |
-||Cost| |  |
+|Design no.| Objective |Score Allocated| Justification for the score |
+|1|Safety|datum |datum |
+||Ease of use |datum | datum|
+||Battery| datum |datum |
+||Use of standard| datum |datum |
+||Cost| datum |  datum|
+|2|Safety|9 |good safety |
+||Ease of use|8 |easy to use |
+||Battery|-6 |not useful |
+||Use of standard|-3 |not that good |
+||Cost|5 | affordable |
+|3|Safety|9 |good safety |
+||Ease of use|8 |easy to use |
+||Battery|12 |very useful |
+||Use of standard| 6|best |
+||Cost|-10 |very costly  |
+|4|Safety|18 |best safety |
+||Ease of use|8 |easy to use |
+||Battery|6 |useful |
+||Use of standard|3 |better |
+||Cost|-5 | costly |
 Justification.
-Design 1:
+Design 1:datum
 Design 2:
 Design 3:
 Design 4:
