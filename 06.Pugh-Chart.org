@@ -20,7 +20,7 @@ Design 1
 
 
 
-![Screenshot 2024-01-11 190219](https://github.com/D-Division-2023-24-Odd/Repo-02/assets/146418964/09e800dd-f5cd-4c5d-a2a3-bd32fd958c8a)
+[[![Screenshot 2024-01-11 190219](https://github.com/D-Division-2023-24-Odd/Repo-02/assets/146418964/09e800dd-f5cd-4c5d-a2a3-bd32fd958c8a)]]
 
 
 
@@ -35,8 +35,7 @@ Design 2
 
 
 
-![Screenshot 2024-01-11 190231](https://github.com/D-Division-2023-24-Odd/Repo-02/assets/146418964/2b15c0f8-5e3c-44de-b6b1-b1e5c8908ebf)
-
+[[![Screenshot 2024-01-11 190231](https://github.com/D-Division-2023-24-Odd/Repo-02/assets/146418964/2b15c0f8-5e3c-44de-b6b1-b1e5c8908ebf)]]
 
 
 
@@ -48,8 +47,7 @@ Design 3
 
 
 
-
-![Screenshot 2024-01-11 190247](https://github.com/D-Division-2023-24-Odd/Repo-02/assets/146418964/b7cf2137-90e5-4e5a-9ede-51adf47f832a)
+[[ ![Screenshot 2024-01-11 190247](https://github.com/D-Division-2023-24-Odd/Repo-02/assets/146418964/b7cf2137-90e5-4e5a-9ede-51adf47f832a)]]
 
 
 
@@ -93,10 +91,6 @@ Task 3.Justification for the scores given
 ||Battery|6 |useful |
 ||Use of standard|3 |better |
 ||Cost|-5 | costly |
-Justification.
-Design 1:datum
-Design 2:
-Design 3:
-Design 4:
+
 
  
