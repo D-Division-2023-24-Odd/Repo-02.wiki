@@ -20,9 +20,7 @@ Design 1
 
 
 
-[[![Screenshot 2024-01-11 190256](https://github.com/D-Division-2023-24-Odd/Repo-02/assets/146418964/2ca51c30-600d-4ab4-9f88-954889588281)]]
-
-
+![Screenshot 2024-01-11 190219](https://github.com/D-Division-2023-24-Odd/Repo-02/assets/146418964/09e800dd-f5cd-4c5d-a2a3-bd32fd958c8a)
 
 
 
@@ -37,6 +35,8 @@ Design 2
 
 
 
+![Screenshot 2024-01-11 190231](https://github.com/D-Division-2023-24-Odd/Repo-02/assets/146418964/2b15c0f8-5e3c-44de-b6b1-b1e5c8908ebf)
+
 
 
 
@@ -49,6 +49,7 @@ Design 3
 
 
 
+![Screenshot 2024-01-11 190247](https://github.com/D-Division-2023-24-Odd/Repo-02/assets/146418964/b7cf2137-90e5-4e5a-9ede-51adf47f832a)
 
 
 
@@ -60,7 +61,7 @@ Design 4
 
 
 
-
+[[![Screenshot 2024-01-11 190256](https://github.com/D-Division-2023-24-Odd/Repo-02/assets/146418964/2ca51c30-600d-4ab4-9f88-954889588281)]]
 
 
 
